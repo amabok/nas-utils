@@ -19,7 +19,7 @@ Open a terminal window and run:
 Then edit  ```bash ~/.nas-fileshare.conf```
 
 ## Commands
-The available commandss are the following
+The available commands are the following
 ``` bash
 mount_nas
 unmount_nas
